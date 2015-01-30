@@ -1,1 +1,1 @@
-[[test.pdf]]
+[[Test|/test.pdf]]
